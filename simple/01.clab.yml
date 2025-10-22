@@ -1,0 +1,31 @@
+---
+name: simple
+
+topology:
+  nodes:
+    h0:
+      kind: linux
+      image: alpine
+      cmd: sleep infinity
+
+    h1:
+      kind: linux
+      image: alpine
+      cmd: sleep infinity
+
+    h2:
+      kind: linux
+      image: alpine
+      cmd: sleep infinity
+
+    h3:
+      kind: linux
+      image: alpine
+      cmd: sleep infinity
+
+  links:
+    - endpoints: [h0:eth1, h1:eth1]
+      ipv4:
+        - []
+    - endpoints: [h1:eth1, h2:eth1]
+    - endpoints: [h2:eth1, h3:eth1]
